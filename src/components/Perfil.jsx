@@ -1,5 +1,5 @@
-function Perfil({nome, idade, perfil}) {
-    return <h2>{nome}, {idade} anos, {perfil}</h2>
+function Perfil(props) {
+    return <h2>{props.nome}, {props.idade} anos, {props.perfil}</h2>
 }
 
 export default Perfil
