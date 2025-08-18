@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
   "name": "tela-inicial",
-=======
-  "name": "aula10",
->>>>>>> 2722eba14f9f3479680912c94ef870fb10f28300
   "private": true,
   "version": "0.0.0",
   "type": "module",
